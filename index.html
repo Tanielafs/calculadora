@@ -1,47 +1,43 @@
 <!DOCTYPE html>
-    <html lang="pt-BR">
-
+<html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Calculadora</title>
-<!-- Carrega o arquivo CSS para estilizar a calculadora -->
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <div class="calculadora">
+    <div class="calculator">
+        <input type="text" id="display" disabled>
 
-    <!-- Visor da calculadora -->
-    <input type="text" id="visor" readonly>
+        <div class="buttons">
+            <button class="btn" onclick="clearDisplay()">C</button>
+            <button class="btn" onclick="deleteLast()">DEL</button>
+            <button class="btn" onclick="append('%')">%</button>
+            <button class="btn operator" onclick="append('/')">/</button>
 
-    <!-- Botões da calculadora -->
-    <div class="botoes">
-    <button onclick="limpar()">C</button>
-    <button onclick="apagar()">←</button>
-    <button onclick="adicionar('%')">%</button>
-    <button class="operador" onclick="adicionar('/')">/</button>
-    <button onclick="adicionar('7')">7</button>
-    <button onclick="adicionar('8')">8</button>
-    <button onclick="adicionar('9')">9</button>
-    <button class="operador" onclick="adicionar('*')">*</button>
-    <button onclick="adicionar('4')">4</button>
-    <button onclick="adicionar('5')">5</button>
-    <button onclick="adicionar('6')">6</button>
-    <button class="operador" onclick="adicionar('-')">-</button>
-    <button onclick="adicionar('1')">1</button>
-    <button onclick="adicionar('2')">2</button>
-    <button onclick="adicionar('3')">3</button>
-    <button class="operador" onclick="adicionar('+')">+</button>
-    <button onclick="adicionar('0')">0</button>
-    <button onclick="adicionar('.')">.</button>
-    <button onclick="calcular()" class="operador" style="grid-column: span 2;">=</button>
+            <button class="btn" onclick="append('7')">7</button>
+            <button class="btn" onclick="append('8')">8</button>
+            <button class="btn" onclick="append('9')">9</button>
+            <button class="btn operator" onclick="append('*')">*</button>
+
+            <button class="btn" onclick="append('4')">4</button>
+            <button class="btn" onclick="append('5')">5</button>
+            <button class="btn" onclick="append('6')">6</button>
+            <button class="btn operator" onclick="append('-')">-</button>
+
+            <button class="btn" onclick="append('1')">1</button>
+            <button class="btn" onclick="append('2')">2</button>
+            <button class="btn" onclick="append('3')">3</button>
+            <button class="btn operator" onclick="append('+')">+</button>
+
+            <button class="btn" onclick="append('0')">0</button>
+            <button class="btn" onclick="append('.')">.</button>
+            <button class="btn equal" onclick="calculate()">=</button>
+        </div>
     </div>
-    </div>
 
-    <!-- Carrega o arquivo JS para as funções da calculadora -->
-    <script src="script.js" defer></script>
+<script src="script.js"></script>
 </body>
-
 </html>
